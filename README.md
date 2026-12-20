@@ -191,6 +191,17 @@
       </a>
     </td>
   </tr>
+  <tr>
+    <td colspan="3" align="center">
+      <h3><code>melodia.hexora.ir</code></h3>
+      <p><b>Hexora Melodia — Immersive Music Platform</b></p>
+      <p>Independent music publication with synchronized lyrics, multilingual translations, interactive WebGL listening experiences and offline PWA playback.</p>
+      <p><code>React</code> · <code>Vite</code> · <code>Node.js</code> · <code>PostgreSQL</code> · <code>Three.js</code></p>
+      <a href="https://melodia.hexora.ir">
+        <img src="https://img.shields.io/badge/LAUNCH_NODE-00FF66?style=for-the-badge&logo=firefox&logoColor=030605" alt="Visit Hexora Melodia" />
+      </a>
+    </td>
+  </tr>
 </table>
 
 <div align="center">
